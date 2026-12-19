@@ -1,0 +1,37 @@
+ATTACK ON TITAN — SHIGANSHINA 3D
+
+CONTENIDO
+- index.html: juego 3D
+- assets/: modelos GLB aportados
+
+IMPORTANTE
+No abras index.html con doble clic (file://), porque Chrome suele bloquear la carga de modelos 3D locales.
+Abre la carpeta mediante un servidor web local.
+
+FORMA RECOMENDADA EN PC
+1. Instala Python 3 si no lo tienes.
+2. Abre una terminal dentro de esta carpeta.
+3. Ejecuta: python -m http.server 8000
+4. Abre Chrome y entra en: http://localhost:8000
+
+EN CHROMEBOOK
+Si tienes Linux activado, extrae el ZIP, abre Terminal, entra en la carpeta y ejecuta:
+python3 -m http.server 8000
+Después abre Chrome en http://localhost:8000
+
+CONTROLES PC
+WASD / flechas: moverse
+Ratón (mantén clic izquierdo y arrastra): girar cámara
+ESPACIO: saltar
+E: gancho ODM
+Q: impulso ODM
+F: acción
+SHIFT: correr
+ESC: pausa
+
+CONTROLES MÓVIL
+Joystick izquierdo: moverse
+Arrastrar el lado derecho de la pantalla: mirar
+SALTO / GANCHO / IMPULSO / ACCIÓN: botones de la derecha
+
+El juego carga Three.js desde CDN, así que necesita conexión a Internet la primera vez.
